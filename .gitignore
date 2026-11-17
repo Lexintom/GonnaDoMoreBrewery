@@ -4,3 +4,8 @@
 /build/
 /.idea/
 /.gradle/
+/common/build/
+/forge/build/
+/forge/.gradle/
+/fabric/.gradle/
+/fabric/build/
