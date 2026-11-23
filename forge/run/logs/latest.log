@@ -1,85 +1,122 @@
-[11:01:58] [main/INFO] (Launcher) ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 1.20.1-5, --assetsDir, C:\Users\Usuario\.gradle\caches\fabric-loom\assets, --gameDir, ., --fml.forgeVersion, 47.4.23, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mixin.config, morebrewery.mixins.json, --mixin.config, morebrewery.mixins.json]
-[11:01:58] [main/INFO] (Launcher) ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
-[11:01:58] [main/INFO] (unprotect) Initializing Unprotect using ModLauncher backend, target: Minecraft and loader classes (minecraft+forge)
-[11:01:58] [main/INFO] (ImmediateWindowHandler) Loading ImmediateWindowProvider fmlearlywindow
-[11:01:58] [main/INFO] (EARLYDISPLAY) Trying GL version 4.6
-[11:01:59] [main/INFO] (EARLYDISPLAY) Requested GL version 4.6 got version 4.6
-[11:01:59] [main/INFO] (mixin) SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Usuario/.gradle/caches/modules-2/files-2.1/dev.architectury/mixin-patched/0.8.5.12/cf1f787f58d3b08b0cb53ecbba7928c09a1893c8/mixin-patched-0.8.5.12.jar%23130!/ Service=ModLauncher Env=CLIENT
-[11:01:59] [pool-5-thread-1/INFO] (EARLYDISPLAY) GL info: Intel(R) UHD Graphics GL version 4.6.0 - Build 31.0.101.4146, Intel
-[11:01:59] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.23\103ee0ecf6e5e4a971ee1ae68384e96fd73b097f\javafmllanguage-1.20.1-47.4.23.jar is missing mods.toml file
-[11:01:59] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.23\2531b2da1460bc09c8ec3bf946e641de664b460d\lowcodelanguage-1.20.1-47.4.23.jar is missing mods.toml file
-[11:01:59] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.23\eebf4eae01f6fde63717bb38b77f9b6b1b50f8\mclanguage-1.20.1-47.4.23.jar is missing mods.toml file
-[11:01:59] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.23\ef56cfb608a4356c3f99dd6a4fa81ce33029bcde\fmlcore-1.20.1-47.4.23.jar is missing mods.toml file
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file javafmllanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2d63534d
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file lowcodelanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2d63534d
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file mclanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2d63534d
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file fmlcore-1.20.1-47.4.23.jar of type LIBRARY with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2d63534d
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2d63534d
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file main of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2d63534d
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file  of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@2d63534d
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file architectury-forge-4d589971-9.2.14.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4619e076
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4619e076
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file lets-do-farm-charm-1038103-4d589971-7088013.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4619e076
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file cloth-config-348521-4d589971-5729105.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4619e076
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file 6487807163471006847.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4619e076
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file architectury-forge-4d589971-9.2.14.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4619e076
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4619e076
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file lets-do-farm-charm-1038103-4d589971-7088013.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4619e076
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file cloth-config-348521-4d589971-5729105.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4619e076
-[11:01:59] [main/INFO] (ModDiscoverer) Found mod file 6487807163471006847.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4619e076
-[11:02:00] [main/INFO] (JarInJarDependencyLocator) No dependencies to load found. Skipping!
-[11:02:03] [main/INFO] (mixin) Compatibility level set to JAVA_17
-[11:02:03] [main/INFO] (LaunchServiceHandler) Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\Usuario\.gradle\caches\fabric-loom\assets, --assetIndex, 1.20.1-5]
-[11:02:04] [main/INFO] (unprotect) Found 7423 Minecraft classes
-[11:02:04] [main/INFO] (mixin) Remapping refMap architectury-forge-refmap.json using RemapperChain (Architectury Patched)
-[11:02:04] [main/INFO] (mixin) Remapping refMap architectury-common-refmap.json using RemapperChain (Architectury Patched)
-[11:02:04] [main/INFO] (mixin) Remapping refMap farm_and_charm-common-refmap.json using RemapperChain (Architectury Patched)
-[11:02:04] [main/INFO] (mixin) Remapping refMap letsdo-farm_and_charm-forge-forge-refmap.json using RemapperChain (Architectury Patched)
-[11:02:04] [main/INFO] (mixin) Remapping refMap brewery-common-refmap.json using RemapperChain (Architectury Patched)
-[11:02:04] [main/INFO] (mixin) Remapping refMap letsdo-brewery-forge-forge-refmap.json using RemapperChain (Architectury Patched)
-[20nov.2026 11:02:24.275] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Usuario/.gradle/caches/fabric-loom/minecraftMaven/net/minecraft/forge-1.20.1-47.4.23-minecraft-merged/1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23/forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar%23201!/assets/.mcassetsroot' uses unexpected schema
-[20nov.2026 11:02:24.277] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Usuario/.gradle/caches/fabric-loom/minecraftMaven/net/minecraft/forge-1.20.1-47.4.23-minecraft-merged/1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23/forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar%23201!/data/.mcassetsroot' uses unexpected schema
-[20nov.2026 11:02:24.318] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[20nov.2026 11:02:24.327] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
-[20nov.2026 11:02:24.603] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.2+13
-[20nov.2026 11:02:25.451] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.23, for MC 1.20.1 with MCP 20230612.114412
-[20nov.2026 11:02:25.460] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.23 Initialized
-[20nov.2026 11:02:26.633] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id architectury:sync_ids
-[20nov.2026 11:02:26.649] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
-[20nov.2026 11:02:26.651] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id farm_and_charm:set_text
-[20nov.2026 11:02:26.651] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id farm_and_charm:sync_saturation
-[20nov.2026 11:02:26.651] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:alcohol_sync_request
-[20nov.2026 11:02:26.652] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:drink_alcohol
-[20nov.2026 11:02:26.653] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:set_sign_text
-[20nov.2026 11:02:28.184] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 188 Datafixer optimizations took 11533 milliseconds
-[20nov.2026 11:02:37.079] [Render thread/WARN] [dev.architectury.registry.registries.forge.RegistrarManagerImpl/]: Registry entry listened Registry Entry [minecraft:entity_type / brewery:beer_elemental] was not realized!
-[20nov.2026 11:02:38.035] [Render thread/INFO] [net.minecraftforge.gametest.ForgeGameTestHooks/]: Enabled Gametest Namespaces: []
-[20nov.2026 11:02:38.445] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources
-[20nov.2026 11:02:38.861] [Worker-Main-2/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.0.06.hex, loading
-[20nov.2026 11:02:38.944] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
-[20nov.2026 11:02:38.969] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:alcohol_sync
-[20nov.2026 11:02:38.979] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:drink_alcohol
-[20nov.2026 11:02:38.981] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:attach_rope
-[20nov.2026 11:02:38.988] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:detach_rope
-[20nov.2026 11:02:39.004] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:sync_rope
-[20nov.2026 11:02:39.007] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:change_hanging_rope
-[20nov.2026 11:02:40.599] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.23 Target: 47.4.28
-[20nov.2026 11:02:46.807] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
-[20nov.2026 11:02:46.808] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
-[20nov.2026 11:02:46.885] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Fones de ouvido (DAPON H02D)
-[20nov.2026 11:02:46.886] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
-[20nov.2026 11:02:47.004] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
-[20nov.2026 11:02:48.717] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
-[20nov.2026 11:02:48.781] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
-[20nov.2026 11:02:48.968] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
-[20nov.2026 11:02:49.180] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
-[20nov.2026 11:02:50.028] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
-[20nov.2026 11:02:50.030] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
-[20nov.2026 11:02:50.030] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
-[20nov.2026 11:02:50.031] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
-[20nov.2026 11:02:50.271] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
-[20nov.2026 11:02:50.554] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
-[20nov.2026 11:02:50.559] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
-[20nov.2026 11:02:50.561] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
-[20nov.2026 11:02:50.804] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient/]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
-[20nov.2026 11:04:18.007] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[06:31:25] [main/INFO] (Launcher) ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 1.20.1-5, --assetsDir, C:\Users\Usuario\.gradle\caches\fabric-loom\assets, --gameDir, ., --fml.forgeVersion, 47.4.23, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mixin.config, morebrewery.mixins.json, --mixin.config, morebrewery.mixins.json]
+[06:31:25] [main/INFO] (Launcher) ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[06:31:25] [main/INFO] (unprotect) Initializing Unprotect using ModLauncher backend, target: Minecraft and loader classes (minecraft+forge)
+[06:31:25] [main/INFO] (ImmediateWindowHandler) Loading ImmediateWindowProvider fmlearlywindow
+[06:31:26] [main/INFO] (EARLYDISPLAY) Trying GL version 4.6
+[06:31:26] [main/INFO] (EARLYDISPLAY) Requested GL version 4.6 got version 4.6
+[06:31:26] [main/INFO] (mixin) SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Usuario/.gradle/caches/modules-2/files-2.1/dev.architectury/mixin-patched/0.8.5.12/cf1f787f58d3b08b0cb53ecbba7928c09a1893c8/mixin-patched-0.8.5.12.jar%23130!/ Service=ModLauncher Env=CLIENT
+[06:31:26] [pool-5-thread-1/INFO] (EARLYDISPLAY) GL info: Intel(R) UHD Graphics GL version 4.6.0 - Build 31.0.101.4146, Intel
+[06:31:26] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.23\103ee0ecf6e5e4a971ee1ae68384e96fd73b097f\javafmllanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[06:31:26] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.23\2531b2da1460bc09c8ec3bf946e641de664b460d\lowcodelanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[06:31:26] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.23\eebf4eae01f6fde63717bb38b77f9b6b1b50f8\mclanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[06:31:26] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.23\ef56cfb608a4356c3f99dd6a4fa81ce33029bcde\fmlcore-1.20.1-47.4.23.jar is missing mods.toml file
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file javafmllanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@46e2a773
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file lowcodelanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@46e2a773
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file mclanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@46e2a773
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file fmlcore-1.20.1-47.4.23.jar of type LIBRARY with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@46e2a773
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@46e2a773
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file main of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@46e2a773
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file  of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@46e2a773
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file architectury-forge-4d589971-9.2.14.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@5c4404dd
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@5c4404dd
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file lets-do-farm-charm-1038103-4d589971-7088013.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@5c4404dd
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file cloth-config-348521-4d589971-5729105.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@5c4404dd
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file 311135590276576906.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@5c4404dd
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file architectury-forge-4d589971-9.2.14.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@5c4404dd
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@5c4404dd
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file lets-do-farm-charm-1038103-4d589971-7088013.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@5c4404dd
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file cloth-config-348521-4d589971-5729105.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@5c4404dd
+[06:31:26] [main/INFO] (ModDiscoverer) Found mod file 311135590276576906.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@5c4404dd
+[06:31:26] [main/INFO] (JarInJarDependencyLocator) No dependencies to load found. Skipping!
+[06:31:27] [main/INFO] (mixin) Compatibility level set to JAVA_17
+[06:31:27] [main/INFO] (LaunchServiceHandler) Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\Usuario\.gradle\caches\fabric-loom\assets, --assetIndex, 1.20.1-5]
+[06:31:27] [main/INFO] (unprotect) Found 7423 Minecraft classes
+[06:31:27] [main/INFO] (mixin) Remapping refMap architectury-forge-refmap.json using RemapperChain (Architectury Patched)
+[06:31:27] [main/INFO] (mixin) Remapping refMap architectury-common-refmap.json using RemapperChain (Architectury Patched)
+[06:31:27] [main/INFO] (mixin) Remapping refMap farm_and_charm-common-refmap.json using RemapperChain (Architectury Patched)
+[06:31:27] [main/INFO] (mixin) Remapping refMap letsdo-farm_and_charm-forge-forge-refmap.json using RemapperChain (Architectury Patched)
+[06:31:27] [main/INFO] (mixin) Remapping refMap brewery-common-refmap.json using RemapperChain (Architectury Patched)
+[06:31:27] [main/INFO] (mixin) Remapping refMap letsdo-brewery-forge-forge-refmap.json using RemapperChain (Architectury Patched)
+[23nov.2026 06:31:31.643] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 188 Datafixer optimizations took 92 milliseconds
+[23nov.2026 06:31:32.829] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Usuario/.gradle/caches/fabric-loom/minecraftMaven/net/minecraft/forge-1.20.1-47.4.23-minecraft-merged/1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23/forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar%23201!/assets/.mcassetsroot' uses unexpected schema
+[23nov.2026 06:31:32.830] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Usuario/.gradle/caches/fabric-loom/minecraftMaven/net/minecraft/forge-1.20.1-47.4.23-minecraft-merged/1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23/forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar%23201!/data/.mcassetsroot' uses unexpected schema
+[23nov.2026 06:31:32.842] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[23nov.2026 06:31:32.845] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[23nov.2026 06:31:32.912] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.2+13
+[23nov.2026 06:31:33.123] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.23, for MC 1.20.1 with MCP 20230612.114412
+[23nov.2026 06:31:33.123] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.23 Initialized
+[23nov.2026 06:31:33.307] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id architectury:sync_ids
+[23nov.2026 06:31:33.309] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[23nov.2026 06:31:33.309] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:alcohol_sync_request
+[23nov.2026 06:31:33.311] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:drink_alcohol
+[23nov.2026 06:31:33.311] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:set_sign_text
+[23nov.2026 06:31:33.325] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id farm_and_charm:set_text
+[23nov.2026 06:31:33.326] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id farm_and_charm:sync_saturation
+[23nov.2026 06:31:35.200] [Render thread/WARN] [dev.architectury.registry.registries.forge.RegistrarManagerImpl/]: Registry entry listened Registry Entry [minecraft:entity_type / brewery:beer_elemental] was not realized!
+[23nov.2026 06:31:35.523] [Render thread/INFO] [net.minecraftforge.gametest.ForgeGameTestHooks/]: Enabled Gametest Namespaces: []
+[23nov.2026 06:31:35.679] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources
+[23nov.2026 06:31:35.772] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[23nov.2026 06:31:35.772] [Worker-Main-8/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.0.06.hex, loading
+[23nov.2026 06:31:35.960] [Worker-Main-14/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:alcohol_sync
+[23nov.2026 06:31:35.961] [Worker-Main-14/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:drink_alcohol
+[23nov.2026 06:31:35.961] [Worker-Main-14/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:attach_rope
+[23nov.2026 06:31:35.963] [Worker-Main-14/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:detach_rope
+[23nov.2026 06:31:35.964] [Worker-Main-14/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:sync_rope
+[23nov.2026 06:31:35.964] [Worker-Main-14/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:change_hanging_rope
+[23nov.2026 06:31:36.284] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.23 Target: 47.4.28
+[23nov.2026 06:31:37.999] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[23nov.2026 06:31:38.001] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[23nov.2026 06:31:38.587] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Fones de ouvido (DAPON H02D)
+[23nov.2026 06:31:38.588] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[23nov.2026 06:31:38.664] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[23nov.2026 06:31:39.484] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[23nov.2026 06:31:39.515] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[23nov.2026 06:31:39.569] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[23nov.2026 06:31:39.627] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[23nov.2026 06:31:39.971] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[23nov.2026 06:31:39.973] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[23nov.2026 06:31:39.974] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[23nov.2026 06:31:39.978] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[23nov.2026 06:31:40.139] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[23nov.2026 06:31:40.315] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
+[23nov.2026 06:31:40.319] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[23nov.2026 06:31:40.320] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[23nov.2026 06:31:40.577] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient/]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
+[23nov.2026 06:31:42.605] [Render thread/WARN] [net.minecraftforge.common.ForgeHooks/WP]: The following mods have version differences that were not resolved:
+generated_b84da4a (version 1 -> MISSING)
+Things may not work well.
+[23nov.2026 06:31:43.069] [Render thread/WARN] [net.minecraft.server.MinecraftServer/]: Missing data pack mod:generated_b84da4a
+[23nov.2026 06:31:43.643] [Worker-Main-13/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag brewery:wheat as it is missing following references: #forge:wheat (from lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar), 
+	#c:wheat (from lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar)
+[23nov.2026 06:31:43.887] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 14 recipes
+[23nov.2026 06:31:43.986] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1360 advancements
+[23nov.2026 06:31:44.476] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.20.1
+[23nov.2026 06:31:44.478] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[23nov.2026 06:31:44.746] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[23nov.2026 06:31:46.096] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[23nov.2026 06:31:46.096] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[23nov.2026 06:31:46.096] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[23nov.2026 06:31:46.266] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 4%
+[23nov.2026 06:31:46.603] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[23nov.2026 06:31:46.607] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 1843 ms
+[23nov.2026 06:31:46.696] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[23nov.2026 06:31:46.696] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[23nov.2026 06:31:46.776] [Render thread/WARN] [io.netty.util.internal.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
+[23nov.2026 06:31:47.221] [Netty Local Client IO #0/INFO] [net.minecraftforge.network.NetworkHooks/]: Connected to a modded server.
+[23nov.2026 06:31:47.260] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:e5efc4e5] logged in with entity id 86 at (34.17622769771652, -60.0, -9.234670672268022)
+[23nov.2026 06:31:47.309] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
+[23nov.2026 06:31:47.778] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 53 advancements
+[23nov.2026 06:32:01.863] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[23nov.2026 06:32:01.909] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Disconnected
+[23nov.2026 06:32:01.909] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev left the game
+[23nov.2026 06:32:01.916] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
+[23nov.2026 06:32:01.954] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[23nov.2026 06:32:01.955] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[23nov.2026 06:32:01.955] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[23nov.2026 06:32:02.158] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[23nov.2026 06:32:02.323] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[23nov.2026 06:32:02.324] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[23nov.2026 06:32:02.347] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (New World (2)): All chunks are saved
+[23nov.2026 06:32:02.347] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[23nov.2026 06:32:02.347] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23nov.2026 06:32:02.347] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

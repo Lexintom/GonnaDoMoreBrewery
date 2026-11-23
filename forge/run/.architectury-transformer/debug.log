@@ -108,95 +108,84 @@
 [Architectury Transformer DEBUG]  - C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\.gradle\loom-cache\remapped_mods\remapped\curse\maven\lets-do-brewery-farm-charm-compat-1038106-4d589971\6847826\lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar
 [Architectury Transformer DEBUG]  - C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\.gradle\loom-cache\remapped_mods\remapped\curse\maven\lets-do-farm-charm-1038103-4d589971\7088013\lets-do-farm-charm-1038103-4d589971-7088013.jar
 [Architectury Transformer DEBUG]  - C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\.gradle\loom-cache\remapped_mods\remapped\curse\maven\cloth-config-348521-4d589971\5729105\cloth-config-348521-4d589971-5729105.jar
-[Architectury Transformer] Read classpath in 1.295 s
+[Architectury Transformer] Read classpath in 1.192 s
 [Architectury Transformer DEBUG] Closed File Systems for C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\common\build\devlibs\morebrewery-common-1.0.0-dev.jar
-[Architectury Transformer DEBUG] Transforming 8 transformer(s) from C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\common\build\devlibs\morebrewery-common-1.0.0-dev.jar to C:\Users\Usuario\AppData\Local\Temp\6487807163471006847.jar: 
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.RuntimeMixinRefmapDetector@6e75aa0d
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformExpectPlatform@7fc229ab
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.RemapInjectables@2cbb3d47
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformPlatformOnly@527e5409
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeAnnotations@1198b989
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment@7ff95560
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.GenerateFakeForgeMod@add0edd
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.FixForgeMixin@2aa3cd93
-[Architectury Transformer DEBUG] Transforming from C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\common\build\devlibs\morebrewery-common-1.0.0-dev.jar to C:\Users\Usuario\AppData\Local\Temp\6487807163471006847.jar with 8 transformer(s) on dev.architectury.transformer.handler.SimpleTransformerHandler
+[Architectury Transformer DEBUG] Transforming 8 transformer(s) from C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\common\build\devlibs\morebrewery-common-1.0.0-dev.jar to C:\Users\Usuario\AppData\Local\Temp\311135590276576906.jar: 
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.RuntimeMixinRefmapDetector@78047b92
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformExpectPlatform@8909f18
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.RemapInjectables@79ca92b9
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformPlatformOnly@1460a8c0
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeAnnotations@4f638935
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment@4387b79e
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.GenerateFakeForgeMod@6e75aa0d
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.FixForgeMixin@7fc229ab
+[Architectury Transformer DEBUG] Transforming from C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\common\build\devlibs\morebrewery-common-1.0.0-dev.jar to C:\Users\Usuario\AppData\Local\Temp\311135590276576906.jar with 8 transformer(s) on dev.architectury.transformer.handler.SimpleTransformerHandler
 [Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x00000144cd08faa8@76908cc0
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x0000024f3f08faa8@bef2d72
 [Architectury Transformer DEBUG] Remapping Classes:
 [Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/minecraftforge/api/distmarker/Dist
 [Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/minecraftforge/api/distmarker/OnlyIn
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing com/lex/MoreBrewery with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing com/lex/alcohol/AlcoholRules with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing com/lex/alcohol/AlcoholSystem with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing com/lex/effect/LightHeadedEffect with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing com/lex/handlers/EffectHandlers with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing com/lex/items/AlcoholicDrink with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing com/lex/registries/BreweryObjectRegistries with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing com/lex/registries/ObjectRegistries with maxs=true frames=true
-[Architectury Transformer DEBUG] Writing com/lex/registries/EffectsRegistries with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing com/lex/effect/ExampleEffect with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing com/lex/effect/LightHeaded with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing com/lex/handlers/EffectHandler with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing com/lex/mixin/BeverageBlockMixin with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing com/lex/registries/ObjectRegistry with maxs=true frames=true
+[Architectury Transformer DEBUG] Writing com/lex/registries/EffectsRegistry with maxs=true frames=true
 [Architectury Transformer DEBUG] Checking whether /morebrewery.mixins.json is a mixin config.
 [Architectury Transformer DEBUG] Checking whether /morebrewery.mixins.json is a mixin config.
 [Architectury Transformer DEBUG] Found mixin config(s): morebrewery.mixins.json
 [Architectury Transformer DEBUG] Appended Launch Argument: [--mixin.config, morebrewery.mixins.json]
-[Architectury Transformer DEBUG] Closed File Systems for C:\Users\Usuario\AppData\Local\Temp\6487807163471006847.jar
+[Architectury Transformer DEBUG] Closed File Systems for C:\Users\Usuario\AppData\Local\Temp\311135590276576906.jar
 [Architectury Transformer] Listening at C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\common\build\devlibs\morebrewery-common-1.0.0-dev.jar
-[Architectury Transformer DEBUG] Temporary jar [C:\Users\Usuario\AppData\Local\Temp\6487807163471006847.jar] contains packages: com.lex.effect, com.lex.items, com.lex.alcohol, com.lex, com.lex.registries, com.lex.handlers
+[Architectury Transformer DEBUG] Temporary jar [C:\Users\Usuario\AppData\Local\Temp\311135590276576906.jar] contains packages: com.lex.mixin, com.lex.effect, com.lex, com.lex.registries, com.lex.handlers
 [Architectury Transformer DEBUG] Closed File Systems for C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\common\build\devlibs\morebrewery-common-1.0.0-dev.jar
-[Architectury Transformer DEBUG] Classpath entry [C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\forge\build\classes\java\main] contains packages: com.lex.mixin, com.lex.forge
+[Architectury Transformer DEBUG] Classpath entry [C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\forge\build\classes\java\main] contains packages: com.lex.forge
 [Architectury Transformer DEBUG] Classpath entry [C:\Users\Usuario\Desktop\PROJETOS\Mods\More_Brewery\forge\build\resources\main] contains packages: 
 [Architectury Transformer DEBUG] Transforming from com/lex/MoreBrewery.class to com/lex/MoreBrewery.class with 8 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x00000144cd08faa8@76908cc0
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x0000024f3f08faa8@bef2d72
 [Architectury Transformer DEBUG] Remapping with Dirty Mappings...
 [Architectury Transformer DEBUG] Remapping Classes:
 [Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/minecraftforge/api/distmarker/Dist
 [Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/minecraftforge/api/distmarker/OnlyIn
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing com/lex/MoreBrewery with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed com/lex/MoreBrewery in 292.0 ms
-[Architectury Transformer DEBUG] Transforming from com/lex/registries/EffectsRegistries.class to com/lex/registries/EffectsRegistries.class with 8 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
+[Architectury Transformer DEBUG] Transformed com/lex/MoreBrewery in 71.37 ms
+[Architectury Transformer DEBUG] Transforming from com/lex/registries/ObjectRegistry.class to com/lex/registries/ObjectRegistry.class with 8 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x00000144cd08faa8@76908cc0
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x0000024f3f08faa8@bef2d72
 [Architectury Transformer DEBUG] Remapping Classes:
 [Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/minecraftforge/api/distmarker/Dist
 [Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/minecraftforge/api/distmarker/OnlyIn
 [Architectury Transformer DEBUG] Found class transformer
-[Architectury Transformer DEBUG] Writing com/lex/registries/EffectsRegistries with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed com/lex/registries/EffectsRegistries in 70.43 ms
-[Architectury Transformer DEBUG] Transforming from com/lex/effect/LightHeadedEffect.class to com/lex/effect/LightHeadedEffect.class with 8 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
+[Architectury Transformer DEBUG] Writing com/lex/registries/ObjectRegistry with maxs=true frames=true
+[Architectury Transformer DEBUG] Transformed com/lex/registries/ObjectRegistry in 20.79 ms
+[Architectury Transformer DEBUG] Transforming from com/lex/registries/EffectsRegistry.class to com/lex/registries/EffectsRegistry.class with 8 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x00000144cd08faa8@76908cc0
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x0000024f3f08faa8@bef2d72
 [Architectury Transformer DEBUG] Remapping Classes:
 [Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/minecraftforge/api/distmarker/Dist
 [Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/minecraftforge/api/distmarker/OnlyIn
 [Architectury Transformer DEBUG] Found class transformer
-[Architectury Transformer DEBUG] Writing com/lex/effect/LightHeadedEffect with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed com/lex/effect/LightHeadedEffect in 29.38 ms
-[Architectury Transformer DEBUG] Transforming from com/lex/registries/ObjectRegistries.class to com/lex/registries/ObjectRegistries.class with 8 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
+[Architectury Transformer DEBUG] Writing com/lex/registries/EffectsRegistry with maxs=true frames=true
+[Architectury Transformer DEBUG] Transformed com/lex/registries/EffectsRegistry in 12.95 ms
+[Architectury Transformer DEBUG] Transforming from com/lex/effect/LightHeaded.class to com/lex/effect/LightHeaded.class with 8 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x00000144cd08faa8@76908cc0
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x0000024f3f08faa8@bef2d72
 [Architectury Transformer DEBUG] Remapping Classes:
 [Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/minecraftforge/api/distmarker/Dist
 [Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/minecraftforge/api/distmarker/OnlyIn
 [Architectury Transformer DEBUG] Found class transformer
-[Architectury Transformer DEBUG] Writing com/lex/registries/ObjectRegistries with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed com/lex/registries/ObjectRegistries in 27.58 ms
-[Architectury Transformer DEBUG] Transforming from com/lex/registries/BreweryObjectRegistries.class to com/lex/registries/BreweryObjectRegistries.class with 8 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
+[Architectury Transformer DEBUG] Writing com/lex/effect/LightHeaded with maxs=true frames=true
+[Architectury Transformer DEBUG] Transformed com/lex/effect/LightHeaded in 12.85 ms
+[Architectury Transformer DEBUG] Transforming from com/lex/handlers/EffectHandler.class to com/lex/handlers/EffectHandler.class with 8 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x00000144cd08faa8@76908cc0
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x0000024f3f08faa8@bef2d72
 [Architectury Transformer DEBUG] Remapping Classes:
 [Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/minecraftforge/api/distmarker/Dist
 [Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/minecraftforge/api/distmarker/OnlyIn
 [Architectury Transformer DEBUG] Found class transformer
-[Architectury Transformer DEBUG] Writing com/lex/registries/BreweryObjectRegistries with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed com/lex/registries/BreweryObjectRegistries in 37.93 ms
-[Architectury Transformer DEBUG] Transforming from com/lex/handlers/EffectHandlers.class to com/lex/handlers/EffectHandlers.class with 8 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
-[Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformForgeEnvironment$$Lambda/0x00000144cd08faa8@76908cc0
-[Architectury Transformer DEBUG] Remapping Classes:
-[Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/minecraftforge/api/distmarker/Dist
-[Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/minecraftforge/api/distmarker/OnlyIn
-[Architectury Transformer DEBUG] Found class transformer
-[Architectury Transformer DEBUG] Writing com/lex/handlers/EffectHandlers with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed com/lex/handlers/EffectHandlers in 70.10 ms
+[Architectury Transformer DEBUG] Writing com/lex/handlers/EffectHandler with maxs=true frames=true
+[Architectury Transformer DEBUG] Transformed com/lex/handlers/EffectHandler in 12.03 ms
