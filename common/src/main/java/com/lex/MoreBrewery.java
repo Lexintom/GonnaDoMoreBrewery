@@ -1,15 +1,15 @@
 package com.lex;
 
-import com.lex.handlers.EffectHandlers;
-import com.lex.registries.EffectsRegistries;
-import com.lex.registries.ObjectRegistries;
+import com.lex.handlers.EffectHandler;
+import com.lex.registries.EffectsRegistry;
+import com.lex.registries.ObjectRegistry;
 
 public final class MoreBrewery {
     public static final String MODID = "morebrewery";
 
     public static void init() {
-        EffectsRegistries.init();
-        ObjectRegistries.init();
-        EffectHandlers.init();
+        ObjectRegistry.init();
+        EffectsRegistry.init();
+        EffectHandler.init();
     }
 }

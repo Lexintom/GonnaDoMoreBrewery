@@ -17,5 +17,50 @@
     },
     "done": true
   },
+  "brewery:main/root": {
+    "criteria": {
+      "seeds": "2026-11-17 11:55:53 -0300"
+    },
+    "done": true
+  },
+  "brewery:main/get_beer_hops": {
+    "criteria": {
+      "beer_hops": "2026-11-17 11:55:53 -0300"
+    },
+    "done": true
+  },
+  "farm_and_charm:main/find_wild_crops": {
+    "criteria": {
+      "oat": "2026-11-17 11:55:53 -0300",
+      "wild_strawberry": "2026-11-17 11:55:53 -0300",
+      "corn": "2026-11-17 11:55:53 -0300",
+      "onion": "2026-11-17 11:55:53 -0300",
+      "wild_corn": "2026-11-17 11:55:53 -0300",
+      "wild_ribwort": "2026-11-17 11:55:53 -0300",
+      "strawberry": "2026-11-17 11:55:53 -0300",
+      "wild_nettle": "2026-11-17 11:55:53 -0300",
+      "barley": "2026-11-17 11:55:53 -0300",
+      "tomato": "2026-11-17 11:55:53 -0300",
+      "lettuce": "2026-11-17 11:55:53 -0300",
+      "wild_lettuce": "2026-11-17 11:55:53 -0300",
+      "wild_tomatoes": "2026-11-17 11:55:53 -0300",
+      "oat_seeds": "2026-11-17 11:55:53 -0300",
+      "tomato_seeds": "2026-11-17 11:55:53 -0300",
+      "barley_seeds": "2026-11-17 11:55:53 -0300",
+      "strawberry_seeds": "2026-11-17 11:55:53 -0300",
+      "lettuce_seeds": "2026-11-17 11:55:53 -0300",
+      "kernels": "2026-11-17 11:55:53 -0300",
+      "wild_barley": "2026-11-17 11:55:53 -0300",
+      "wild_onion": "2026-11-17 11:55:53 -0300",
+      "wild_oat": "2026-11-17 11:55:53 -0300"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2026-11-17 11:55:55 -0300"
+    },
+    "done": true
+  },
   "DataVersion": 3465
 }
