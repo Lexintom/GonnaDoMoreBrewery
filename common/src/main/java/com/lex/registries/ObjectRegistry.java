@@ -21,7 +21,7 @@ public class ObjectRegistry {
     public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(MoreBrewery.MODID, Registries.BLOCK);
     public static final Registrar<Block> BLOCK_REGISTRAR = BLOCKS.getRegistrar();
     public static final RegistrySupplier<Block> CACHACA = registerBeer("cachaca", EffectsRegistry.LIGHT_HEADED);
-    public static final RegistrySupplier<Block> VODKA = registerBeer("vodka", EffectsRegistry.)
+    public static final RegistrySupplier<Block> VODKA = registerBeer("vodka", EffectsRegistry.CONFUSION_TOUCH);
 
 
     public static RegistrySupplier<Block> registerBeer(String name, RegistrySupplier<MobEffect> effect) {
