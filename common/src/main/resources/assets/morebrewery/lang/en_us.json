@@ -1,5 +1,10 @@
 {
   "block.morebrewery.cachaca": "Cachaça",
   "item.morebrewery.cachaca": "Cachaça",
-  "effect.morebrewery.lightheaded": "Light-Headed"
+  "block.morebrewery.vodka": "Vodka",
+  "item.morebrewery.vodka": "Vodka",
+
+  "effect.morebrewery.lightheaded": "Light-Headed",
+  "effect.morebrewery.confusion_touch": "Touch of Confusion",
+  "effect.morebrewery.confusion": "Confusion"
 }

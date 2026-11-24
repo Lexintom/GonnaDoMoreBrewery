@@ -3,9 +3,12 @@
   "package": "com.lex.mixin",
   "compatibilityLevel": "JAVA_17",
   "minVersion": "0.8",
-  "client": [],
+  "client": [
+    "client.ConfusedPlayerMixin"
+  ],
   "mixins": [
-    "BeverageBlockMixin"
+    "BeverageBlockMixin",
+    "ConfusedMobMixin"
   ],
   "injectors": {
     "defaultRequire": 1
