@@ -1,9 +1,7 @@
 package com.lex.registries;
 
 import com.lex.MoreBrewery;
-import com.lex.effect.ConfusionTouch;
-import com.lex.effect.ExampleEffect;
-import com.lex.effect.LightHeaded;
+import com.lex.effect.*;
 import com.lex.effect.hurt.Confusion;
 import dev.architectury.registry.registries.DeferredRegister;
 import dev.architectury.registry.registries.RegistrySupplier;
@@ -17,6 +15,8 @@ public class EffectsRegistry {
     public static final RegistrySupplier<MobEffect> LIGHT_HEADED = EFFECTS.register("lightheaded", LightHeaded::new);
     public static final RegistrySupplier<MobEffect> CONFUSION_TOUCH = EFFECTS.register("confusion_touch", ConfusionTouch::new);
     public static final RegistrySupplier<MobEffect> CONFUSION = EFFECTS.register("confusion", Confusion::new);
+    public static final RegistrySupplier<MobEffect> FEEDING = EFFECTS.register("feeding", FeedingEffect::new);
+    public static final RegistrySupplier<MobEffect> PIRATE_FEAST = EFFECTS.register("feast", PirateFeast::new);
     public static void init() {
         EFFECTS.register();
     };

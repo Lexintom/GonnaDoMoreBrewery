@@ -35,12 +35,12 @@ dependencies {
 
     // Architectury API. This is optional, and you can comment it out if you don't need it.
     modImplementation "dev.architectury:architectury-forge:$rootProject.architectury_api_version"
-
     common(project(path: ':common', configuration: 'namedElements')) { transitive = false }
     shadowBundle project(path: ':common', configuration: 'transformProductionForge')
     modImplementation "curse.maven:lets-do-brewery-farm-charm-compat-1038106:6847826"
     modImplementation "curse.maven:lets-do-farm-charm-1038103:7088013"
     modImplementation "curse.maven:cloth-config-348521:5729105"
+    modRuntimeOnly "mezz.jei:jei-1.20.1-forge:15.20.0.112"
 }
 
 processResources {
@@ -62,5 +62,8 @@ remapJar {
 repositories {
     maven {
         url "https://cursemaven.com"
+    }
+    maven {
+        url = uri("https://maven.blamejared.com")
     }
 }

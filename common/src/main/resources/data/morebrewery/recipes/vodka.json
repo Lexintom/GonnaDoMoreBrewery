@@ -1,0 +1,18 @@
+{
+  "type": "brewery:brewing",
+  "ingredients": [
+    {
+      "item": "brewery:dried_oat"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "farm_and_charm:yeast"
+    }
+  ],
+  "material": "WOOD",
+  "result": {
+    "item": "morebrewery:vodka"
+  }
+}

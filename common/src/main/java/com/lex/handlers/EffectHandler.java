@@ -3,51 +3,125 @@ package com.lex.handlers;
 import com.lex.registries.EffectsRegistry;
 import dev.architectury.event.EventResult;
 import dev.architectury.event.events.common.EntityEvent;
-import net.minecraft.world.effect.MobEffect;
+import dev.architectury.event.events.common.TickEvent;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.player.Player;
-
-import java.util.Random;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.storage.loot.LootParams;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 
 public class EffectHandler {
 
     public static void AttackEffects() {
         EntityEvent.LIVING_HURT.register((entity, source, amount) -> {
-                    if (entity.level().isClientSide()) return EventResult.pass();
-                    if (!(source.getEntity() instanceof LivingEntity attacker)) return EventResult.pass();
-                    int chance = new Random().nextInt(10);
-                    MobEffect lighthead = EffectsRegistry.LIGHT_HEADED.get();
-                    MobEffect confusiontouch = EffectsRegistry.CONFUSION_TOUCH.get();
-                    MobEffect confusion = EffectsRegistry.CONFUSION.get();
+            if (!(entity.level() instanceof ServerLevel level)) return EventResult.pass();
+            if (!(source.getEntity() instanceof LivingEntity attacker)) return EventResult.pass();
 
-                    //LightHeaded
-                    if (attacker.hasEffect(lighthead)) {
-                        int amp = attacker.getEffect(lighthead).getAmplifier();
-                        if (1 + amp > chance) {
-                            return EventResult.interruptFalse();
-                        }
-                    }
-                    if (entity.hasEffect(lighthead)) {
-                        int amp = entity.getEffect(lighthead).getAmplifier();
-                        if (1 + amp > chance) {
-                            return EventResult.interruptFalse();
-                        }
-                    }
+            var random = level.getRandom();
 
-                    MobEffectInstance touch = attacker.getEffect(confusiontouch);
-                    if (touch != null) {
-                        int duration = 20 * 15 * (1 + touch.getAmplifier());
-                        entity.addEffect(new MobEffectInstance(confusion, duration));
-                    }
+            // Light-Headed: mantém o sorteio compartilhado do código original.
+            var lightHeaded = EffectsRegistry.LIGHT_HEADED.get();
+            var erro = attacker.getEffect(lightHeaded);
+            var esquiva = entity.getEffect(lightHeaded);
 
-                    return EventResult.pass();
+            if (erro != null || esquiva != null) {
+                int sorteio = random.nextInt(10);
+                if ((erro != null && sorteio <= erro.getAmplifier())
+                        || (esquiva != null && sorteio <= esquiva.getAmplifier())) {
+                    return EventResult.interruptFalse();
                 }
-        );
+            }
+
+            // Pirate Feast: nível I = 10%, II = 20%, ... X = 100%.
+            var feast = attacker.getEffect(EffectsRegistry.PIRATE_FEAST.get());
+            if (feast != null && random.nextInt(10) <= feast.getAmplifier()) {
+                if (entity instanceof ServerPlayer player) {
+                    droparDoInventario(player, random);
+                } else {
+                    droparDaTabela(level, entity, attacker, source);
+                }
+            }
+
+            var touch = attacker.getEffect(EffectsRegistry.CONFUSION_TOUCH.get());
+            if (touch != null) {
+                int duration = 15 * 20 * (1 + touch.getAmplifier());
+                entity.addEffect(new MobEffectInstance(EffectsRegistry.CONFUSION.get(), duration));
+            }
+
+            return EventResult.pass();
+        });
     }
 
+    private static void droparDoInventario(ServerPlayer player, RandomSource random) {
+        Inventory inventario = player.getInventory();
+        int ocupados = 0;
+
+        for (ItemStack pilha : inventario.items) {
+            if (!pilha.isEmpty()) ocupados++;
+        }
+
+        if (ocupados == 0) return;
+
+        // Por exemplo, 0 escolhe o primeiro slot ocupado, 1 escolhe o segundo.
+        int escolhido = random.nextInt(ocupados);
+        for (int slot = 0; slot < inventario.items.size(); slot++) {
+            if (inventario.getItem(slot).isEmpty()) continue;
+
+            if (escolhido == 0) {
+                ItemStack item = inventario.removeItem(slot, 1);
+                inventario.setChanged();
+                player.spawnAtLocation(item);
+                return;
+            }
+            escolhido--;
+        }
+    }
+
+    private static void droparDaTabela(ServerLevel level, LivingEntity alvo,
+                                       LivingEntity atacante, DamageSource source) {
+        var contexto = new LootParams.Builder(level)
+                .withParameter(LootContextParams.THIS_ENTITY, alvo)
+                .withParameter(LootContextParams.ORIGIN, alvo.position())
+                .withParameter(LootContextParams.DAMAGE_SOURCE, source)
+                .withParameter(LootContextParams.KILLER_ENTITY, atacante)
+                .withOptionalParameter(LootContextParams.DIRECT_KILLER_ENTITY, source.getDirectEntity());
+
+        if (atacante instanceof ServerPlayer player) {
+            contexto.withParameter(LootContextParams.LAST_DAMAGE_PLAYER, player);
+            contexto.withLuck(player.getLuck());
+        }
+
+        var tabela = level.getServer().getLootData().getLootTable(alvo.getLootTable());
+        var drops = tabela.getRandomItems(contexto.create(LootContextParamSets.ENTITY));
+        if (drops.isEmpty()) return;
+
+        ItemStack pilha = drops.get(level.getRandom().nextInt(drops.size()));
+        alvo.spawnAtLocation(pilha.split(1));
+    }
+
+    public static void PlayerTickEffects() {
+        TickEvent.PLAYER_POST.register(player -> {
+            if (player.level().isClientSide()) return;
+
+            var feeding = player.getEffect(EffectsRegistry.FEEDING.get());
+            if (feeding == null) return;
+
+            int amp = feeding.getAmplifier();
+            int intervalo = Math.max(1, 100 - 20 * amp);
+            if (player.tickCount % intervalo == 0) {
+                player.getFoodData().eat(3 * (1 + amp), 2.0F);
+            }
+        });
+    }
 
     public static void init() {
         AttackEffects();
+        PlayerTickEffects();
     }
 }

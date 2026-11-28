@@ -3,8 +3,21 @@
   "item.morebrewery.cachaca": "Cachaça",
   "block.morebrewery.vodka": "Vodka",
   "item.morebrewery.vodka": "Vodka",
+  "block.morebrewery.mead": "Mead",
+  "item.morebrewery.mead": "Mead",
+  "block.morebrewery.alcohol": "Alcohol",
+  "item.morebrewery.alcohol": "Alcohol",
+  "block.morebrewery.grog": "Sea Grog",
+  "item.morebrewery.grog": "Sea Grog",
+  "block.morebrewery.golden_ale": "Pirate Grog",
+  "item.morebrewery.golden_ale": "Pirate Grog",
 
   "effect.morebrewery.lightheaded": "Light-Headed",
-  "effect.morebrewery.confusion_touch": "Touch of Confusion",
-  "effect.morebrewery.confusion": "Confusion"
+  "effect.morebrewery.confusion_touch": "Confusing Touch",
+  "effect.morebrewery.confusion": "Confusion",
+  "effect.morebrewery.feeding": "Feeding",
+  "effect.morebrewery.feast": "Pirate Feast",
+  "effect.morebrewery.healing": "Healing Spree",
+
+  "itemGroup.morebrewery.drinks": "[Gonna Do More] Brewery"
 }

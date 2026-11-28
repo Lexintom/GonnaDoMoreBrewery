@@ -12,7 +12,7 @@ dependencies {
     modImplementation "dev.architectury:architectury:$rootProject.architectury_api_version"
     modCompileOnly "curse.maven:lets-do-brewery-farm-charm-compat-1038106:6847826"
     modCompileOnly "curse.maven:lets-do-farm-charm-1038103:7088013"
-}
+ }
 repositories {
     maven {
         url "https://cursemaven.com"
