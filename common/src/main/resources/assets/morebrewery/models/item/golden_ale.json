@@ -1,1 +1,6 @@
-{"parent": "morebrewery:item/mead"}
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "morebrewery:item/golden_ale"
+  }
+}

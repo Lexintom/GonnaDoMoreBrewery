@@ -38,6 +38,7 @@ public class ObjectRegistry {
     public static final RegistrySupplier<Block> MEAD = registerBeer("mead", EffectsRegistry.FEEDING);
     public static final RegistrySupplier<Block> ETHANOL = registerBeer("alcohol", () -> MobEffects.WITHER);
     public static final RegistrySupplier<Block> GROG = registerBeer("grog", EffectsRegistry.PIRATE_FEAST);
+    public static final RegistrySupplier<Block> ALE = registerBeer("golden_ale", EffectsRegistry.HEALING_SPREE);
 
 
     public static RegistrySupplier<Block> registerBeer(String name, Supplier<? extends MobEffect> effect) {

@@ -108,14 +108,26 @@ public class EffectHandler {
     public static void PlayerTickEffects() {
         TickEvent.PLAYER_POST.register(player -> {
             if (player.level().isClientSide()) return;
-
             var feeding = player.getEffect(EffectsRegistry.FEEDING.get());
-            if (feeding == null) return;
+            var healing = player.getEffect(EffectsRegistry.HEALING_SPREE.get());
 
-            int amp = feeding.getAmplifier();
-            int intervalo = Math.max(1, 100 - 20 * amp);
-            if (player.tickCount % intervalo == 0) {
-                player.getFoodData().eat(3 * (1 + amp), 2.0F);
+            //Feeding
+
+            if (feeding != null) {
+                int amp = feeding.getAmplifier();
+                int ticks = Math.max(1, 100 - 20 * amp);
+                if (player.tickCount % ticks == 0) {
+                    player.getFoodData().eat(3 * (1 + amp), 2.0F);
+                }
+            }
+
+            //HealingSpree
+            if (healing != null) {
+                int amp = healing.getAmplifier();
+                int ticks = Math.max(1, 200 - 40 * amp);
+                if (player.tickCount % ticks == 0) {
+                    player.heal(4);
+                }
             }
         });
     }

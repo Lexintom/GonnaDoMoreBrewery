@@ -20,5 +20,5 @@ public class EffectsRegistry {
     public static final RegistrySupplier<MobEffect> HEALING_SPREE = EFFECTS.register("healing", HealingSpree::new);
     public static void init() {
         EFFECTS.register();
-    };
+    }
 }
