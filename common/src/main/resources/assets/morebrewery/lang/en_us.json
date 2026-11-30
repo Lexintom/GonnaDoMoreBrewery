@@ -11,6 +11,8 @@
   "item.morebrewery.grog": "Sea Grog",
   "block.morebrewery.golden_ale": "Golden Ale",
   "item.morebrewery.golden_ale": "Golden Ale",
+  "block.morebrewery.moonshine": "Moonshine",
+  "item.morebrewery.moonshine": "Moonshine",
 
   "effect.morebrewery.lightheaded": "Light-Headed",
   "effect.morebrewery.confusion_touch": "Confusing Touch",
@@ -18,6 +20,7 @@
   "effect.morebrewery.feeding": "Feeding",
   "effect.morebrewery.feast": "Pirate Feast",
   "effect.morebrewery.healing": "Healing Spree",
+  "effect.morebrewery.fall_rescue": "Fall Rescue",
 
   "itemGroup.morebrewery.drinks": "[Gonna Do More] Brewery"
 }

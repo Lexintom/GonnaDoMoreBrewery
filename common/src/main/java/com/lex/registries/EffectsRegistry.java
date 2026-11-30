@@ -18,6 +18,7 @@ public class EffectsRegistry {
     public static final RegistrySupplier<MobEffect> FEEDING = EFFECTS.register("feeding", FeedingEffect::new);
     public static final RegistrySupplier<MobEffect> PIRATE_FEAST = EFFECTS.register("feast", PirateFeast::new);
     public static final RegistrySupplier<MobEffect> HEALING_SPREE = EFFECTS.register("healing", HealingSpree::new);
+    public static final RegistrySupplier<MobEffect> FALL_RESCUE = EFFECTS.register("fall_rescue", FallRescue::new);
     public static void init() {
         EFFECTS.register();
     }

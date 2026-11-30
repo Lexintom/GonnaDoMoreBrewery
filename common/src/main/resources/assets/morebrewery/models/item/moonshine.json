@@ -1,1 +1,6 @@
-{"parent": "morebrewery:item/cachaca"}
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "morebrewery:item/moonshine"
+  }
+}
