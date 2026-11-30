@@ -40,6 +40,7 @@ dependencies {
     modImplementation "curse.maven:lets-do-brewery-farm-charm-compat-1038106:6847826"
     modImplementation "curse.maven:lets-do-farm-charm-1038103:7088013"
     modImplementation "curse.maven:cloth-config-348521:5729105"
+    modImplementation "curse.maven:lets-do-herbal-brews-951221:6458889"
     modRuntimeOnly "mezz.jei:jei-1.20.1-forge:15.20.0.112"
 }
 

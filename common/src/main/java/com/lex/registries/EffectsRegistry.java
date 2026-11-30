@@ -1,8 +1,8 @@
 package com.lex.registries;
 
 import com.lex.MoreBrewery;
-import com.lex.effect.*;
-import com.lex.effect.hurt.Confusion;
+import com.lex.effect.brewery.*;
+import com.lex.effect.brewery.hurt.Confusion;
 import dev.architectury.registry.registries.DeferredRegister;
 import dev.architectury.registry.registries.RegistrySupplier;
 import net.minecraft.core.registries.Registries;

@@ -158,8 +158,7 @@ public class EffectHandler {
 
         if (posicao.y < level.getMinBuildHeight()
                 || !level.getWorldBorder().isWithinBounds(corpo)
-                || !level.noCollision(player, corpo)
-                || level.containsAnyLiquid(corpo)) {
+                || !level.noCollision(player, corpo)) {
             return false;
         }
 
@@ -174,9 +173,12 @@ public class EffectHandler {
         BlockPos inicio = BlockPos.containing(corpo.minX, corpo.minY - 0.04, corpo.minZ);
         BlockPos fim = BlockPos.containing(corpo.maxX, corpo.maxY, corpo.maxZ);
 
+        // Em terreno seco, a varredura de perigos já cobre toda a caixa do corpo.
+        boolean encontrouFluido = false;
         for (BlockPos bloco : BlockPos.betweenClosed(inicio, fim)) {
             var estado = level.getBlockState(bloco);
 
+            encontrouFluido = encontrouFluido || !estado.getFluidState().isEmpty();
             if (estado.is(BlockTags.FIRE)
                     || estado.is(Blocks.MAGMA_BLOCK)
                     || estado.is(Blocks.CACTUS)
@@ -188,7 +190,7 @@ public class EffectHandler {
             }
         }
 
-        return true;
+        return !encontrouFluido || !level.containsAnyLiquid(corpo);
     }
 
     private static boolean resgatarMoonshine(ServerPlayer player) {

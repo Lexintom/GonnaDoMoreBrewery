@@ -1,201 +1,188 @@
-[09:40:17] [main/INFO] (Launcher) ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 1.20.1-5, --assetsDir, C:\Users\Usuario\.gradle\caches\fabric-loom\assets, --gameDir, ., --fml.forgeVersion, 47.4.23, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mixin.config, morebrewery.mixins.json, --mixin.config, morebrewery.mixins.json]
-[09:40:17] [main/INFO] (Launcher) ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
-[09:40:18] [main/INFO] (unprotect) Initializing Unprotect using ModLauncher backend, target: Minecraft and loader classes (minecraft+forge)
-[09:40:18] [main/INFO] (ImmediateWindowHandler) Loading ImmediateWindowProvider fmlearlywindow
-[09:40:18] [main/INFO] (EARLYDISPLAY) Trying GL version 4.6
-[09:40:19] [main/INFO] (EARLYDISPLAY) Requested GL version 4.6 got version 4.6
-[09:40:19] [main/INFO] (mixin) SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Usuario/.gradle/caches/modules-2/files-2.1/dev.architectury/mixin-patched/0.8.5.12/cf1f787f58d3b08b0cb53ecbba7928c09a1893c8/mixin-patched-0.8.5.12.jar%23130!/ Service=ModLauncher Env=CLIENT
-[09:40:20] [pool-5-thread-1/INFO] (EARLYDISPLAY) GL info: Intel(R) UHD Graphics GL version 4.6.0 - Build 31.0.101.4146, Intel
-[09:40:20] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.23\103ee0ecf6e5e4a971ee1ae68384e96fd73b097f\javafmllanguage-1.20.1-47.4.23.jar is missing mods.toml file
-[09:40:20] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.23\2531b2da1460bc09c8ec3bf946e641de664b460d\lowcodelanguage-1.20.1-47.4.23.jar is missing mods.toml file
-[09:40:20] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.23\eebf4eae01f6fde63717bb38b77f9b6b1b50f8\mclanguage-1.20.1-47.4.23.jar is missing mods.toml file
-[09:40:20] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.23\ef56cfb608a4356c3f99dd6a4fa81ce33029bcde\fmlcore-1.20.1-47.4.23.jar is missing mods.toml file
-[09:40:20] [main/INFO] (ModDiscoverer) Found mod file javafmllanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@42bb0492
-[09:40:20] [main/INFO] (ModDiscoverer) Found mod file lowcodelanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@42bb0492
-[09:40:20] [main/INFO] (ModDiscoverer) Found mod file mclanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@42bb0492
-[09:40:20] [main/INFO] (ModDiscoverer) Found mod file fmlcore-1.20.1-47.4.23.jar of type LIBRARY with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@42bb0492
-[09:40:20] [main/INFO] (ModDiscoverer) Found mod file forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@42bb0492
-[09:40:20] [main/INFO] (ModDiscoverer) Found mod file main of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@42bb0492
-[09:40:20] [main/INFO] (ModDiscoverer) Found mod file  of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@42bb0492
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file architectury-forge-4d589971-9.2.14.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file lets-do-farm-charm-1038103-4d589971-7088013.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file cloth-config-348521-4d589971-5729105.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file jei-1.20.1-forge-4d589971-15.20.0.112.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file 15307030539245962279.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file architectury-forge-4d589971-9.2.14.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file lets-do-farm-charm-1038103-4d589971-7088013.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file cloth-config-348521-4d589971-5729105.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file jei-1.20.1-forge-4d589971-15.20.0.112.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (ModDiscoverer) Found mod file 15307030539245962279.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@6fc44cb6
-[09:40:22] [main/INFO] (JarInJarDependencyLocator) No dependencies to load found. Skipping!
-[09:40:29] [main/INFO] (mixin) Compatibility level set to JAVA_17
-[09:40:29] [main/INFO] (LaunchServiceHandler) Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\Usuario\.gradle\caches\fabric-loom\assets, --assetIndex, 1.20.1-5]
-[09:40:29] [main/INFO] (unprotect) Found 7423 Minecraft classes
-[09:40:29] [main/INFO] (mixin) Remapping refMap architectury-forge-refmap.json using RemapperChain (Architectury Patched)
-[09:40:29] [main/INFO] (mixin) Remapping refMap architectury-common-refmap.json using RemapperChain (Architectury Patched)
-[09:40:29] [main/INFO] (mixin) Remapping refMap farm_and_charm-common-refmap.json using RemapperChain (Architectury Patched)
-[09:40:29] [main/INFO] (mixin) Remapping refMap letsdo-farm_and_charm-forge-forge-refmap.json using RemapperChain (Architectury Patched)
-[09:40:29] [main/INFO] (mixin) Remapping refMap brewery-common-refmap.json using RemapperChain (Architectury Patched)
-[09:40:30] [main/INFO] (mixin) Remapping refMap letsdo-brewery-forge-forge-refmap.json using RemapperChain (Architectury Patched)
-[30nov.2026 09:40:44.733] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 188 Datafixer optimizations took 249 milliseconds
-[30nov.2026 09:40:47.807] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Usuario/.gradle/caches/fabric-loom/minecraftMaven/net/minecraft/forge-1.20.1-47.4.23-minecraft-merged/1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23/forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar%23201!/assets/.mcassetsroot' uses unexpected schema
-[30nov.2026 09:40:47.807] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Usuario/.gradle/caches/fabric-loom/minecraftMaven/net/minecraft/forge-1.20.1-47.4.23-minecraft-merged/1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23/forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar%23201!/data/.mcassetsroot' uses unexpected schema
-[30nov.2026 09:40:47.831] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[30nov.2026 09:40:47.838] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
-[30nov.2026 09:40:48.108] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.2+13
-[30nov.2026 09:40:49.592] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.23, for MC 1.20.1 with MCP 20230612.114412
-[30nov.2026 09:40:49.594] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.23 Initialized
-[30nov.2026 09:40:51.334] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id architectury:sync_ids
-[30nov.2026 09:40:51.347] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
-[30nov.2026 09:40:51.347] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:alcohol_sync_request
-[30nov.2026 09:40:51.354] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:drink_alcohol
-[30nov.2026 09:40:51.354] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id farm_and_charm:set_text
-[30nov.2026 09:40:51.360] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:set_sign_text
-[30nov.2026 09:40:51.361] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id farm_and_charm:sync_saturation
-[30nov.2026 09:40:51.600] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
-[30nov.2026 09:40:51.617] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 12.18 ms
-[30nov.2026 09:41:01.698] [Render thread/WARN] [dev.architectury.registry.registries.forge.RegistrarManagerImpl/]: Registry entry listened Registry Entry [minecraft:entity_type / brewery:beer_elemental] was not realized!
-[30nov.2026 09:41:03.851] [Render thread/INFO] [net.minecraftforge.gametest.ForgeGameTestHooks/]: Enabled Gametest Namespaces: []
-[30nov.2026 09:41:05.368] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources
-[30nov.2026 09:41:06.311] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
-[30nov.2026 09:41:06.349] [Worker-Main-12/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.0.06.hex, loading
-[30nov.2026 09:41:07.595] [Worker-Main-10/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:alcohol_sync
-[30nov.2026 09:41:07.618] [Worker-Main-10/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:drink_alcohol
-[30nov.2026 09:41:07.627] [Worker-Main-10/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:attach_rope
-[30nov.2026 09:41:07.634] [Worker-Main-10/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:detach_rope
-[30nov.2026 09:41:07.647] [Worker-Main-10/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:sync_rope
-[30nov.2026 09:41:07.656] [Worker-Main-10/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:change_hanging_rope
-[30nov.2026 09:41:09.876] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.23 Target: 47.4.28
-[30nov.2026 09:41:18.170] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
-[30nov.2026 09:41:18.171] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
-[30nov.2026 09:41:18.266] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Fones de ouvido (DAPON H02D)
-[30nov.2026 09:41:18.268] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
-[30nov.2026 09:41:18.451] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
-[30nov.2026 09:41:21.388] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
-[30nov.2026 09:41:21.461] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
-[30nov.2026 09:41:21.606] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
-[30nov.2026 09:41:21.831] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
-[30nov.2026 09:41:22.740] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
-[30nov.2026 09:41:22.742] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
-[30nov.2026 09:41:22.744] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
-[30nov.2026 09:41:22.748] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
-[30nov.2026 09:41:23.104] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
-[30nov.2026 09:41:23.510] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
-[30nov.2026 09:41:23.522] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
-[30nov.2026 09:41:23.525] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x0 minecraft:textures/atlas/mob_effects.png-atlas
-[30nov.2026 09:41:23.586] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 jei:textures/atlas/gui.png-atlas
-[30nov.2026 09:41:23.915] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient/]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
-[30nov.2026 09:42:21.069] [Render thread/WARN] [net.minecraftforge.common.ForgeHooks/WP]: The following mods have version differences that were not resolved:
-generated_fdaa18e (version 1 -> MISSING)
+[11:21:04] [main/INFO] (Launcher) ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 1.20.1-5, --assetsDir, C:\Users\Usuario\.gradle\caches\fabric-loom\assets, --gameDir, ., --fml.forgeVersion, 47.4.23, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mixin.config, morebrewery.mixins.json, --mixin.config, morebrewery.mixins.json]
+[11:21:04] [main/INFO] (Launcher) ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[11:21:04] [main/INFO] (unprotect) Initializing Unprotect using ModLauncher backend, target: Minecraft and loader classes (minecraft+forge)
+[11:21:04] [main/INFO] (ImmediateWindowHandler) Loading ImmediateWindowProvider fmlearlywindow
+[11:21:05] [main/INFO] (EARLYDISPLAY) Trying GL version 4.6
+[11:21:05] [main/INFO] (EARLYDISPLAY) Requested GL version 4.6 got version 4.6
+[11:21:05] [main/INFO] (mixin) SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Usuario/.gradle/caches/modules-2/files-2.1/dev.architectury/mixin-patched/0.8.5.12/cf1f787f58d3b08b0cb53ecbba7928c09a1893c8/mixin-patched-0.8.5.12.jar%23130!/ Service=ModLauncher Env=CLIENT
+[11:21:05] [pool-5-thread-1/INFO] (EARLYDISPLAY) GL info: Intel(R) UHD Graphics GL version 4.6.0 - Build 31.0.101.4146, Intel
+[11:21:05] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.23\103ee0ecf6e5e4a971ee1ae68384e96fd73b097f\javafmllanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[11:21:05] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.23\2531b2da1460bc09c8ec3bf946e641de664b460d\lowcodelanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[11:21:05] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.23\eebf4eae01f6fde63717bb38b77f9b6b1b50f8\mclanguage-1.20.1-47.4.23.jar is missing mods.toml file
+[11:21:05] [main/WARN] (ModFileParser) Mod file C:\Users\Usuario\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.23\ef56cfb608a4356c3f99dd6a4fa81ce33029bcde\fmlcore-1.20.1-47.4.23.jar is missing mods.toml file
+[11:21:05] [main/INFO] (ModDiscoverer) Found mod file javafmllanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@315dd34e
+[11:21:05] [main/INFO] (ModDiscoverer) Found mod file lowcodelanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@315dd34e
+[11:21:05] [main/INFO] (ModDiscoverer) Found mod file mclanguage-1.20.1-47.4.23.jar of type LANGPROVIDER with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@315dd34e
+[11:21:05] [main/INFO] (ModDiscoverer) Found mod file fmlcore-1.20.1-47.4.23.jar of type LIBRARY with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@315dd34e
+[11:21:05] [main/INFO] (ModDiscoverer) Found mod file forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@315dd34e
+[11:21:05] [main/INFO] (ModDiscoverer) Found mod file main of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@315dd34e
+[11:21:05] [main/INFO] (ModDiscoverer) Found mod file  of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.MinecraftLocator@315dd34e
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file architectury-forge-4d589971-9.2.14.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file lets-do-farm-charm-1038103-4d589971-7088013.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file cloth-config-348521-4d589971-5729105.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file lets-do-herbal-brews-951221-4d589971-6458889.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file jei-1.20.1-forge-4d589971-15.20.0.112.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file 10041179155355455470.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file architectury-forge-4d589971-9.2.14.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file lets-do-farm-charm-1038103-4d589971-7088013.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file cloth-config-348521-4d589971-5729105.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file lets-do-herbal-brews-951221-4d589971-6458889.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file jei-1.20.1-forge-4d589971-15.20.0.112.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (ModDiscoverer) Found mod file 10041179155355455470.jar of type MOD with provider net.minecraftforge.fml.loading.moddiscovery.ClasspathLocator@4f22873b
+[11:21:06] [main/INFO] (JarInJarDependencyLocator) No dependencies to load found. Skipping!
+[11:21:07] [main/INFO] (mixin) Compatibility level set to JAVA_17
+[11:21:07] [main/INFO] (LaunchServiceHandler) Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\Usuario\.gradle\caches\fabric-loom\assets, --assetIndex, 1.20.1-5]
+[11:21:07] [main/INFO] (unprotect) Found 7423 Minecraft classes
+[11:21:07] [main/INFO] (mixin) Remapping refMap architectury-forge-refmap.json using RemapperChain (Architectury Patched)
+[11:21:07] [main/INFO] (mixin) Remapping refMap architectury-common-refmap.json using RemapperChain (Architectury Patched)
+[11:21:07] [main/INFO] (mixin) Remapping refMap letsdo-herbalbrews-forge-forge-refmap.json using RemapperChain (Architectury Patched)
+[11:21:07] [main/INFO] (mixin) Remapping refMap farm_and_charm-common-refmap.json using RemapperChain (Architectury Patched)
+[11:21:07] [main/INFO] (mixin) Remapping refMap letsdo-farm_and_charm-forge-forge-refmap.json using RemapperChain (Architectury Patched)
+[11:21:07] [main/INFO] (mixin) Remapping refMap brewery-common-refmap.json using RemapperChain (Architectury Patched)
+[11:21:07] [main/INFO] (mixin) Remapping refMap letsdo-brewery-forge-forge-refmap.json using RemapperChain (Architectury Patched)
+[30nov.2026 11:21:12.179] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 188 Datafixer optimizations took 87 milliseconds
+[30nov.2026 11:21:13.509] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Usuario/.gradle/caches/fabric-loom/minecraftMaven/net/minecraft/forge-1.20.1-47.4.23-minecraft-merged/1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23/forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar%23201!/assets/.mcassetsroot' uses unexpected schema
+[30nov.2026 11:21:13.509] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Usuario/.gradle/caches/fabric-loom/minecraftMaven/net/minecraft/forge-1.20.1-47.4.23-minecraft-merged/1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23/forge-1.20.1-47.4.23-minecraft-merged-1.20.1-loom.mappings.1_20_1.layered+hash.40359-v2-forge-1.20.1-47.4.23.jar%23201!/data/.mcassetsroot' uses unexpected schema
+[30nov.2026 11:21:13.522] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[30nov.2026 11:21:13.525] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[30nov.2026 11:21:13.589] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.2+13
+[30nov.2026 11:21:13.819] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.23, for MC 1.20.1 with MCP 20230612.114412
+[30nov.2026 11:21:13.820] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.23 Initialized
+[30nov.2026 11:21:13.999] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id architectury:sync_ids
+[30nov.2026 11:21:14.002] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[30nov.2026 11:21:14.003] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:alcohol_sync_request
+[30nov.2026 11:21:14.004] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:drink_alcohol
+[30nov.2026 11:21:14.004] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id brewery:set_sign_text
+[30nov.2026 11:21:14.022] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[30nov.2026 11:21:14.027] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 4.001 ms
+[30nov.2026 11:21:14.028] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id farm_and_charm:set_text
+[30nov.2026 11:21:14.029] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id farm_and_charm:sync_saturation
+[30nov.2026 11:21:15.956] [Render thread/WARN] [dev.architectury.registry.registries.forge.RegistrarManagerImpl/]: Registry entry listened Registry Entry [minecraft:entity_type / brewery:beer_elemental] was not realized!
+[30nov.2026 11:21:15.958] [Render thread/WARN] [dev.architectury.registry.registries.forge.RegistrarManagerImpl/]: Registry entry listened Registry Entry [minecraft:entity_type / brewery:beer_elemental] was not realized!
+[30nov.2026 11:21:16.359] [Render thread/INFO] [net.minecraftforge.gametest.ForgeGameTestHooks/]: Enabled Gametest Namespaces: []
+[30nov.2026 11:21:16.649] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources
+[30nov.2026 11:21:16.765] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[30nov.2026 11:21:16.855] [Worker-Main-12/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.0.06.hex, loading
+[30nov.2026 11:21:17.130] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:alcohol_sync
+[30nov.2026 11:21:17.132] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:drink_alcohol
+[30nov.2026 11:21:17.133] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:attach_rope
+[30nov.2026 11:21:17.135] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:detach_rope
+[30nov.2026 11:21:17.136] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:sync_rope
+[30nov.2026 11:21:17.137] [Worker-Main-1/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id brewery:change_hanging_rope
+[30nov.2026 11:21:17.368] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.4.23 Target: 47.4.28
+[30nov.2026 11:21:17.609] [Worker-Main-9/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'morebrewery:blockstates/template_tea.json' missing model for variant: 'morebrewery:template_tea#facing=south'
+[30nov.2026 11:21:17.609] [Worker-Main-9/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'morebrewery:blockstates/template_tea.json' missing model for variant: 'morebrewery:template_tea#facing=east'
+[30nov.2026 11:21:17.609] [Worker-Main-9/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'morebrewery:blockstates/template_tea.json' missing model for variant: 'morebrewery:template_tea#facing=north'
+[30nov.2026 11:21:17.609] [Worker-Main-9/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'morebrewery:blockstates/template_tea.json' missing model for variant: 'morebrewery:template_tea#facing=west'
+[30nov.2026 11:21:17.609] [Worker-Main-9/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'morebrewery:blockstates/flowery_tea.json' missing model for variant: 'morebrewery:flowery_tea#facing=south'
+[30nov.2026 11:21:17.609] [Worker-Main-9/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'morebrewery:blockstates/flowery_tea.json' missing model for variant: 'morebrewery:flowery_tea#facing=north'
+[30nov.2026 11:21:17.609] [Worker-Main-9/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'morebrewery:blockstates/flowery_tea.json' missing model for variant: 'morebrewery:flowery_tea#facing=west'
+[30nov.2026 11:21:17.609] [Worker-Main-9/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'morebrewery:blockstates/flowery_tea.json' missing model for variant: 'morebrewery:flowery_tea#facing=east'
+[30nov.2026 11:21:17.619] [Worker-Main-9/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'morebrewery:template_tea#inventory' referenced from: morebrewery:template_tea#inventory: java.io.FileNotFoundException: morebrewery:models/item/template_tea.json
+[30nov.2026 11:21:17.620] [Worker-Main-9/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'morebrewery:flowery_tea#inventory' referenced from: morebrewery:flowery_tea#inventory: java.io.FileNotFoundException: morebrewery:models/item/flowery_tea.json
+[30nov.2026 11:21:19.449] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[30nov.2026 11:21:19.449] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[30nov.2026 11:21:19.485] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Fones de ouvido (DAPON H02D)
+[30nov.2026 11:21:19.487] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[30nov.2026 11:21:19.595] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[30nov.2026 11:21:20.727] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[30nov.2026 11:21:20.763] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[30nov.2026 11:21:20.832] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[30nov.2026 11:21:20.901] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[30nov.2026 11:21:21.132] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[30nov.2026 11:21:21.132] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[30nov.2026 11:21:21.133] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[30nov.2026 11:21:21.134] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[30nov.2026 11:21:21.312] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[30nov.2026 11:21:21.504] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
+[30nov.2026 11:21:21.506] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[30nov.2026 11:21:21.507] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x0 minecraft:textures/atlas/mob_effects.png-atlas
+[30nov.2026 11:21:21.525] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 jei:textures/atlas/gui.png-atlas
+[30nov.2026 11:21:21.766] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient/]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
+[30nov.2026 11:21:23.565] [Render thread/WARN] [net.minecraftforge.common.ForgeHooks/WP]: The following mods have version differences that were not resolved:
+generated_0f6fb74 (version 1 -> MISSING)
 Things may not work well.
-[30nov.2026 09:42:22.022] [Render thread/WARN] [net.minecraft.server.MinecraftServer/]: Missing data pack mod:generated_fdaa18e
-[30nov.2026 09:42:23.301] [Worker-Main-7/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag brewery:wheat as it is missing following references: #forge:wheat (from lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar), 
+[30nov.2026 11:21:24.016] [Render thread/WARN] [net.minecraft.server.MinecraftServer/]: Missing data pack mod:generated_0f6fb74
+[30nov.2026 11:21:24.974] [Worker-Main-1/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag brewery:wheat as it is missing following references: #forge:wheat (from lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar), 
 	#c:wheat (from lets-do-brewery-farm-charm-compat-1038106-4d589971-6847826.jar)
-[30nov.2026 09:42:23.813] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 14 recipes
-[30nov.2026 09:42:24.020] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1360 advancements
-[30nov.2026 09:42:24.912] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.20.1
-[30nov.2026 09:42:24.912] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
-[30nov.2026 09:42:25.366] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
-[30nov.2026 09:42:27.788] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[30nov.2026 09:42:27.789] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[30nov.2026 09:42:27.789] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[30nov.2026 09:42:27.790] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[30nov.2026 09:42:27.790] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[30nov.2026 09:42:27.874] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[30nov.2026 09:42:28.384] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 42%
-[30nov.2026 09:42:28.707] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
-[30nov.2026 09:42:28.712] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 3345 ms
-[30nov.2026 09:42:29.046] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
-[30nov.2026 09:42:29.049] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
-[30nov.2026 09:42:29.244] [Render thread/WARN] [io.netty.util.internal.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
-[30nov.2026 09:42:29.973] [Netty Local Client IO #0/INFO] [net.minecraftforge.network.NetworkHooks/]: Connected to a modded server.
-[30nov.2026 09:42:30.056] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:790c03d8] logged in with entity id 14 at (95.99326258639718, -60.0, -243.50433279774586)
-[30nov.2026 09:42:30.134] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
-[30nov.2026 09:42:30.234] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver received class net.minecraftforge.client.event.ClientPlayerNetworkEvent$LoggingIn
-[30nov.2026 09:42:30.234] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver transitioning state from DISABLED to ENABLED
-[30nov.2026 09:42:30.516] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver received class net.minecraftforge.client.event.RecipesUpdatedEvent
-[30nov.2026 09:42:30.538] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver received class net.minecraftforge.event.TagsUpdatedEvent
-[30nov.2026 09:42:30.538] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver transitioning state from ENABLED to JEI_STARTED
-[30nov.2026 09:42:30.540] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Starting JEI...
-[30nov.2026 09:42:30.552] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering item subtypes...
-[30nov.2026 09:42:30.562] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering item subtypes took 10.21 ms
-[30nov.2026 09:42:30.563] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering fluid subtypes...
-[30nov.2026 09:42:30.566] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering fluid subtypes took 3.190 ms
-[30nov.2026 09:42:30.570] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering ingredients...
-[30nov.2026 09:42:30.671] [Render thread/WARN] [mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory/]: Item Group has no display items and no search tab display items. Items from this group will be missing from the JEI ingredient list. Operator Utilities
-[30nov.2026 09:42:30.709] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: jei:minecraft took 138.6 milliseconds
-[30nov.2026 09:42:30.710] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering ingredients took 139.6 ms
-[30nov.2026 09:42:30.710] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering extra ingredients...
-[30nov.2026 09:42:30.712] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering extra ingredients took 612.6 μs
-[30nov.2026 09:42:30.714] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering search ingredient aliases...
-[30nov.2026 09:42:30.716] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering search ingredient aliases took 1.343 ms
-[30nov.2026 09:42:30.744] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering categories...
-[30nov.2026 09:42:30.770] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: jei:minecraft took 26.67 milliseconds
-[30nov.2026 09:42:30.791] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: jei:internal took 11.65 milliseconds
-[30nov.2026 09:42:30.791] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering categories took 47.82 ms
-[30nov.2026 09:42:30.794] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering vanilla category extensions...
-[30nov.2026 09:42:30.801] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering vanilla category extensions took 7.572 ms
-[30nov.2026 09:42:30.803] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipe catalysts...
-[30nov.2026 09:42:30.807] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipe catalysts took 2.625 ms
-[30nov.2026 09:42:30.808] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building recipe registry...
-[30nov.2026 09:42:30.850] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building recipe registry took 41.64 ms
-[30nov.2026 09:42:30.852] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced plugins...
-[30nov.2026 09:42:30.854] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced plugins took 836.3 μs
-[30nov.2026 09:42:30.856] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes...
-[30nov.2026 09:42:31.221] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: jei:minecraft took 364.5 milliseconds
-[30nov.2026 09:42:31.313] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: jei:internal took 87.52 milliseconds
-[30nov.2026 09:42:31.314] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes took 457.1 ms
-[30nov.2026 09:42:31.324] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes transfer handlers...
-[30nov.2026 09:42:31.332] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes transfer handlers took 7.431 ms
-[30nov.2026 09:42:31.342] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building runtime...
-[30nov.2026 09:42:31.351] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering gui handlers...
-[30nov.2026 09:42:31.369] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering gui handlers: jei:gui took 11.21 milliseconds
-[30nov.2026 09:42:31.369] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering gui handlers took 18.93 ms
-[30nov.2026 09:42:31.377] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Runtime...
-[30nov.2026 09:42:31.381] [Render thread/INFO] [mezz.jei.gui.startup.JeiGuiStarter/]: Starting JEI GUI
-[30nov.2026 09:42:31.382] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building ingredient list...
-[30nov.2026 09:42:31.425] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building ingredient list took 43.22 ms
-[30nov.2026 09:42:31.426] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building ingredient filter...
-[30nov.2026 09:42:31.530] [Render thread/INFO] [mezz.jei.gui.ingredients.IngredientFilter/]: Adding 1733 ingredients
-[30nov.2026 09:42:31.756] [Render thread/INFO] [mezz.jei.gui.ingredients.IngredientFilter/]: Added 1733 ingredients
-[30nov.2026 09:42:31.757] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building ingredient filter took 331.2 ms
-[30nov.2026 09:42:31.916] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering Runtime: jei:forge_gui took 537.1 milliseconds
-[30nov.2026 09:42:31.916] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Runtime took 538.2 ms
-[30nov.2026 09:42:31.917] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building runtime took 573.7 ms
-[30nov.2026 09:42:31.918] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime...
-[30nov.2026 09:42:31.919] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime took 616.3 μs
-[30nov.2026 09:42:31.919] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Starting JEI took 1.379 s
-[30nov.2026 09:42:32.525] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 141 advancements
-[30nov.2026 09:42:36.877] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Set own game mode to Creative Mode]
-[30nov.2026 09:42:36.890] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
-[30nov.2026 09:42:56.627] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev has made the advancement [Hot Stuff]
-[30nov.2026 09:42:56.631] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev has made the advancement [Hot Stuff]
-[30nov.2026 09:42:56.668] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 142 advancements
-[30nov.2026 09:42:58.486] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Set own game mode to Survival Mode]
-[30nov.2026 09:42:58.488] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Survival Mode
-[30nov.2026 09:43:15.058] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[30nov.2026 09:43:15.091] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[30nov.2026 09:43:15.130] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[30nov.2026 09:43:15.136] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[30nov.2026 09:43:15.680] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver received class net.minecraftforge.client.event.ClientPlayerNetworkEvent$LoggingOut
-[30nov.2026 09:43:15.680] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver transitioning state from JEI_STARTED to DISABLED
-[30nov.2026 09:43:15.680] [Render thread/INFO] [mezz.jei.library.startup.JeiStarter/]: Stopping JEI
-[30nov.2026 09:43:15.680] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime Unavailable...
-[30nov.2026 09:43:15.680] [Render thread/INFO] [mezz.jei.forge.plugins.forge.ForgeGuiPlugin/]: Stopping JEI GUI
-[30nov.2026 09:43:15.684] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime Unavailable took 3.055 ms
-[30nov.2026 09:43:15.717] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Disconnected
-[30nov.2026 09:43:15.717] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev left the game
-[30nov.2026 09:43:15.762] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
-[30nov.2026 09:43:15.786] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
-[30nov.2026 09:43:15.788] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
-[30nov.2026 09:43:15.789] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
-[30nov.2026 09:43:16.267] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[30nov.2026 09:43:16.615] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[30nov.2026 09:43:16.616] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[30nov.2026 09:43:16.653] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (New World (2)): All chunks are saved
-[30nov.2026 09:43:16.653] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[30nov.2026 09:43:16.653] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[30nov.2026 09:43:16.653] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
-[30nov.2026 09:44:46.350] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[30nov.2026 11:21:25.354] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 16 recipes
+[30nov.2026 11:21:25.422] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1386 advancements
+[30nov.2026 11:21:25.882] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.20.1
+[30nov.2026 11:21:25.882] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[30nov.2026 11:21:26.125] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[30nov.2026 11:21:28.932] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[30nov.2026 11:21:28.932] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[30nov.2026 11:21:28.934] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[30nov.2026 11:21:28.934] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[30nov.2026 11:21:28.934] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[30nov.2026 11:21:28.934] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[30nov.2026 11:21:29.133] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[30nov.2026 11:21:29.636] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 42%
+[30nov.2026 11:21:30.132] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 86%
+[30nov.2026 11:21:30.250] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[30nov.2026 11:21:30.256] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 4125 ms
+[30nov.2026 11:21:30.351] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[30nov.2026 11:21:30.353] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[30nov.2026 11:21:30.429] [Render thread/WARN] [io.netty.util.internal.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
+[30nov.2026 11:21:30.811] [Netty Local Client IO #0/INFO] [net.minecraftforge.network.NetworkHooks/]: Connected to a modded server.
+[30nov.2026 11:21:30.867] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:6e8f2d32] logged in with entity id 14 at (97.37278275669632, -61.0, -237.45705307640708)
+[30nov.2026 11:21:30.927] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
+[30nov.2026 11:21:30.994] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver received class net.minecraftforge.client.event.ClientPlayerNetworkEvent$LoggingIn
+[30nov.2026 11:21:30.994] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver transitioning state from DISABLED to ENABLED
+[30nov.2026 11:21:31.140] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver received class net.minecraftforge.client.event.RecipesUpdatedEvent
+[30nov.2026 11:21:31.154] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver received class net.minecraftforge.event.TagsUpdatedEvent
+[30nov.2026 11:21:31.155] [Render thread/INFO] [mezz.jei.forge.startup.StartEventObserver/]: JEI StartEventObserver transitioning state from ENABLED to JEI_STARTED
+[30nov.2026 11:21:31.155] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Starting JEI...
+[30nov.2026 11:21:31.162] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering item subtypes...
+[30nov.2026 11:21:31.167] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering item subtypes took 5.040 ms
+[30nov.2026 11:21:31.168] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering fluid subtypes...
+[30nov.2026 11:21:31.169] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering fluid subtypes took 1.695 ms
+[30nov.2026 11:21:31.172] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering ingredients...
+[30nov.2026 11:21:31.225] [Render thread/WARN] [mezz.jei.library.plugins.vanilla.ingredients.ItemStackListFactory/]: Item Group has no display items and no search tab display items. Items from this group will be missing from the JEI ingredient list. Operator Utilities
+[30nov.2026 11:21:31.250] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: jei:minecraft took 77.73 milliseconds
+[30nov.2026 11:21:31.250] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering ingredients took 78.55 ms
+[30nov.2026 11:21:31.251] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering extra ingredients...
+[30nov.2026 11:21:31.252] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering extra ingredients took 744.9 μs
+[30nov.2026 11:21:31.254] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering search ingredient aliases...
+[30nov.2026 11:21:31.255] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering search ingredient aliases took 1.087 ms
+[30nov.2026 11:21:31.272] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering categories...
+[30nov.2026 11:21:31.293] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: jei:minecraft took 18.70 milliseconds
+[30nov.2026 11:21:31.308] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering categories took 34.56 ms
+[30nov.2026 11:21:31.309] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering vanilla category extensions...
+[30nov.2026 11:21:31.317] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering vanilla category extensions took 6.031 ms
+[30nov.2026 11:21:31.318] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipe catalysts...
+[30nov.2026 11:21:31.320] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipe catalysts took 1.897 ms
+[30nov.2026 11:21:31.321] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building recipe registry...
+[30nov.2026 11:21:31.340] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building recipe registry took 18.70 ms
+[30nov.2026 11:21:31.342] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced plugins...
+[30nov.2026 11:21:31.343] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced plugins took 408.4 μs
+[30nov.2026 11:21:31.344] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes...
+[30nov.2026 11:21:31.596] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: jei:minecraft took 250.7 milliseconds
+[30nov.2026 11:21:31.644] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: jei:internal took 45.49 milliseconds
+[30nov.2026 11:21:31.645] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes took 300.4 ms
+[30nov.2026 11:21:31.654] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes transfer handlers...
+[30nov.2026 11:21:31.658] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes transfer handlers took 4.385 ms
+[30nov.2026 11:21:31.665] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building runtime...
+[30nov.2026 11:21:31.669] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering gui handlers...
+[30nov.2026 11:21:31.683] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering gui handlers took 13.43 ms
+[30nov.2026 11:21:31.689] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Runtime...
+[30nov.2026 11:21:31.691] [Render thread/INFO] [mezz.jei.gui.startup.JeiGuiStarter/]: Starting JEI GUI
+[30nov.2026 11:21:31.691] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building ingredient list...
+[30nov.2026 11:21:31.719] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building ingredient list took 27.49 ms
+[30nov.2026 11:21:31.720] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building ingredient filter...
+[30nov.2026 11:21:31.767] [Render thread/INFO] [mezz.jei.gui.ingredients.IngredientFilter/]: Adding 1774 ingredients
+[30nov.2026 11:21:31.919] [Render thread/INFO] [mezz.jei.gui.ingredients.IngredientFilter/]: Added 1774 ingredients
+[30nov.2026 11:21:31.921] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building ingredient filter took 200.8 ms
+[30nov.2026 11:21:32.010] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering Runtime: jei:forge_gui took 321.1 milliseconds
+[30nov.2026 11:21:32.011] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Runtime took 321.9 ms
+[30nov.2026 11:21:32.012] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Building runtime took 347.0 ms
+[30nov.2026 11:21:32.012] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime...
+[30nov.2026 11:21:32.013] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime took 373.7 μs
+[30nov.2026 11:21:32.013] [Render thread/INFO] [mezz.jei.core.util.LoggedTimer/]: Starting JEI took 857.7 ms
+[30nov.2026 11:21:32.338] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 153 advancements
+[30nov.2026 11:21:39.312] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Unknown or incomplete command, see below for error
+[30nov.2026 11:21:39.315] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] ...wery_flesh<--[HERE]
+[30nov.2026 11:21:44.256] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Played sound morebrewery:flowery_flesh to Dev]
+[30nov.2026 11:21:44.262] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Played sound morebrewery:flowery_flesh to Dev

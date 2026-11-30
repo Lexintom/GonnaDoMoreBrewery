@@ -1,4 +1,4 @@
-package com.lex.effect.hurt;
+package com.lex.effect.brewery.hurt;
 
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectCategory;

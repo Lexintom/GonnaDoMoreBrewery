@@ -6,10 +6,10 @@ import dev.architectury.registry.registries.DeferredRegister;
 import dev.architectury.registry.registries.Registrar;
 import dev.architectury.registry.registries.RegistrySupplier;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
-import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -21,17 +21,21 @@ import net.satisfy.brewery.core.item.DrinkBlockItem;
 
 import java.util.function.Supplier;
 
-public class ObjectRegistry {
+public class ObjectsRegistry {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(MoreBrewery.MODID, Registries.ITEM);
     public static final Registrar<Item> ITEM_REGISTRAR = ITEMS.getRegistrar();
 
     public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(MoreBrewery.MODID, Registries.BLOCK);
     public static final Registrar<Block> BLOCK_REGISTRAR = BLOCKS.getRegistrar();
+
+
     public static final DeferredRegister<CreativeModeTab> TABS =
             DeferredRegister.create(MoreBrewery.MODID, Registries.CREATIVE_MODE_TAB);
+
+
     public static final RegistrySupplier<CreativeModeTab> DRINKS_TAB = TABS.register("drinks", () ->
             CreativeTabRegistry.create(Component.translatableWithFallback("itemGroup." + MoreBrewery.MODID + ".drinks", "More Brewery"),
-                    () -> new ItemStack(ObjectRegistry.CACHACA.get())));
+                    () -> new ItemStack(ObjectsRegistry.CACHACA.get())));
 
     public static final RegistrySupplier<Block> CACHACA = registerBeer("cachaca", EffectsRegistry.LIGHT_HEADED);
     public static final RegistrySupplier<Block> VODKA = registerBeer("vodka", EffectsRegistry.CONFUSION_TOUCH);

@@ -7,7 +7,7 @@
     "client.ConfusedPlayerMixin"
   ],
   "mixins": [
-    "BeverageBlockMixin",
+    "BlockMixin",
     "ConfusedMobMixin"
   ],
   "injectors": {

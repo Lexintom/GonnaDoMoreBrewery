@@ -22,5 +22,12 @@
   "effect.morebrewery.healing": "Healing Spree",
   "effect.morebrewery.fall_rescue": "Fall Rescue",
 
-  "itemGroup.morebrewery.drinks": "[Gonna Do More] Brewery"
+  "itemGroup.morebrewery.drinks": "[Gonna Do More] Brewery",
+
+
+  "block.morebrewery.flowery_tea": "Flowery Tea",
+  "item.morebrewery.flowery_tea": "Flowery Tea",
+  "item.morebrewery.flowery_flesh": "Flowery's Flesh  ",
+
+  "itemGroup.morebrewery.teas": "[Gonna Do More] HerbalBrews"
 }
